@@ -24,3 +24,24 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Pastikan ditaruh di paling bawah file globals.css */
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 10px; /* Sedikit lebih lebar agar mudah diklik */
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #fff7ed; /* Warna orange sangat muda (orange-50) */
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #f97316; /* Warna orange-500 */
+  border-radius: 10px;
+  border: 2px solid #fff7ed; /* Memberi jarak antara thumb dan track */
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #ea580c; /* Orange lebih gelap saat disentuh kursor */
+}
